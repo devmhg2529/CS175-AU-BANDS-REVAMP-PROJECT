@@ -46,6 +46,9 @@ body{
 #contact{
     text-align:center;
 }
+.link{
+    color:#5C068C;
+}
 
 /* ---------- Navigation Dropdown ---------- */
 .site-dropdown {
