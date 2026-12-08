@@ -43,6 +43,10 @@ body{
     padding:0;
     display:block;
 }
+#contact{
+    text-align:center;
+    color:#5C068C;
+}
 
 /* ---------- Navigation Dropdown ---------- */
 .site-dropdown {
